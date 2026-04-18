@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8" />
+  
+  <title> Form </title>
+
+  <style>
+
+    body{
+        background-color: #222;
+        color: thistle;
+    }
+
+    .container { max-width: 600px; 
+        margin: 40px auto; 
+        font-family: Arial, sans-serif; 
+    }
+
+    .highlight { color: #2a6f97; text-align: center;}
+
+    #form-div {
+        margin-top: 30px;
+        margin-bottom: 30px;
+        text-align: center;
+        
+    }
+
+    #form-div input {
+        padding: 8px;
+        margin-bottom: 10px;
+        border: 1px solid #555;
+        background-color: #333;
+        color: thistle;
+        width: 50%;
+        box-sizing: border-box;
+    }
+
+    #form-div .sbmt {
+        background-color: teal;
+        color: white;
+        padding: 10px;
+        border: none;
+        cursor: pointer;
+        width: 50%;
+    }
+
+    #form-div .sbmt:hover {
+        background-color: rgb(1, 117, 117);
+    }
+
+    .profilepic {
+        width: 90px;
+        height: 90px;
+        overflow: hidden;
+        border-radius: 50%;
+        margin: 10px;
+        margin-bottom: 15px;
+    }
+
+    .profilepic img{
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        overflow: hidden;
+    }
+
+    .card {
+        height: 90%;
+        max-width: 35%;
+        padding: 10px;
+        border: #a6a6a6 2px solid;
+        border-radius: 20px;
+        
+    }
+
+    h3, h5{
+        margin-left: 10px;
+        margin-right: 9px;
+        color: thistle;
+        margin-bottom: 0;
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+<div class="container">
+    <h1 class="highlight">Hello World</h1> 
+</div>
+
+    <div id="main">
+    <form action="" id="form-div">
+      <input type="text" placeholder="Profile Image Address" />
+      <input type="text" placeholder="Name" />
+      <input type="text" placeholder="Info" />
+      <input class="sbmt" type="submit" />
+      <!-- <button type="submit">Submit</button> -->
+    </form>
+    </div>
+
+    <script src="form.js"></script>
+
+</body>
+</html>
+
