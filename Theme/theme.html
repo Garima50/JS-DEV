@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Theme Toggle</title>
+
+  <style>
+    :root {
+      --bg: #ffffff;
+      --text: #111111;
+      --card: #f4f4f5;
+      --border: #e5e7eb;
+    }
+
+    body.dark {
+      --bg: #0f172a;
+      --text: #e5e7eb;
+      --card: #1e293b;
+      --border: #334155;
+    }
+
+    body.light {
+      --bg: #f7f7f7;
+      --text: #282828;
+      --card: #ebecee;
+      --border: #334155;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: system-ui, sans-serif;
+      transition: background 0.25s, color 0.25s;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .box {
+      padding: 24px;
+      border-radius: 12px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      text-align: center;
+      min-width: 240px;
+    }
+
+    .toggle-btn {
+      margin-top: 16px;
+      padding: 8px 16px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background-color: rgba(191, 190, 190, 0.5);
+      color: var(--text);
+      cursor: pointer;
+    }
+
+    .toggle-btn:hover {
+      opacity: 0.8;
+    }
+  </style>
+
+</head>
+<body>
+
+  <div class="box">
+    <h3>Theme</h3>
+    <button class="toggle-btn" id="themeToggle">
+      Toggle Theme
+    </button>
+  </div>
+
+  <script src="theme.js" ></script>
+
+</body>
+</html>
